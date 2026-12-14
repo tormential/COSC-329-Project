@@ -10,8 +10,8 @@ Specific features:
 3. mean_score: 
     = the weighted mean of assessments scored before the midterm cutoff. This is perhaps the most important feature since it will measure the student's current progress in the module. The downside here is that perhaps using the weighted mean rather than the regular mean will fail to capture information about students who only focus on the larger assignments and may fall behind on practice by not completing the smaller assignments.
 
-4. Activity-type click counts:
-    = the sum of the student's clicks for each VLE activity type. The retained types are dualpane, externalquiz, forumng, glossary, homepage, oucollaborate, oucontent, ouwiki, page, questionnaire, quiz, resource, subpage, and url. Counts are transformed with ln(1 + count) to reduce skew. Dataplus, folder, htmlactivity, ouelluminate, repeatactivity, and sharedsubpage counts are excluded, due to being sparse. Although this is a loss of information, it is very slight.
+4. Activity click counts:
+    = the sum of the student's clicks for each VLE activity type. The retained types are dualpane, externalquiz, forumng, glossary, homepage, oucollaborate, oucontent, ouwiki, page, questionnaire, quiz, resource, subpage, and url. Counts are transformed with ln(1 + count) to reduce skew. Dataplus, folder, htmlactivity, ouelluminate, repeatactivity, and sharedsubpage counts are excluded, due to being sparse. Although this is a loss of information, it is slight and outweighed by the benefits to reducing the complexity of the feature matrix.
 
 5. IMD percentile:
     =  upper bound of each imd_band as a value from 0.10 to 1.00 (for example, 90-100% becomes 1.00). Missing values are filled with the mean IMD percentile for the student's region (or the overall mean if a region has no IMD values). Region is then excluded from model predictors, since I thought that it might not be too relevant past this point.
