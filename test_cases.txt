@@ -1,0 +1,18 @@
+Test Cases:
+
+Run the tests in test_workflow.py. All results are found in test_figures in the results folder in the main directory.
+
+The tests use short, synthetic datasets. 
+
+1. Loading and feature engineering
+   Creates tables for 4 students, then runs the data-loading
+   and feature-building steps. Checks that risk labels and assessment counts
+   are created correctly, and after cutoff assessment data is ignored.
+
+2. Training pipeline
+   Runs one classifier for one trial with two group-stratified folds. Checks
+   that the test metrics are written.
+
+3. Visualization
+   Creates the metric and feature-importance charts.
+   All five files are generated in results/test_figures/.
