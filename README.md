@@ -4,7 +4,7 @@
 # COSC-329-Project
 Predicting at-risk students after an early assessment using the Open University Learning Analytics Dataset (OULAD)
 
-
+NOTE: studentVle.csv was too large to include in the github repository. In order to run this project, download the dataset at https://www.kaggle.com/datasets/anlgrbz/student-demographics-online-education-dataoulad, then put the studentVle file into the oulad_data folder.
 
 To run the entire data loading -> visualization workflow, run the main.py file.
 The outputs for the model performance metrics and model features can be found in the results folder.
